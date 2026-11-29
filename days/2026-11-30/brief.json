@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "mix_id": "2026-11-30",
+  "date": "2026-11-30",
+  "theme": {
+    "id": "coastal",
+    "name": "Coastal Highway Sunset",
+    "scene": "A clifftop coastal highway at sunset, ocean on one side, palm trees and a long sweeping bend.",
+    "setting": "coastal highway",
+    "time_of_day": "sunset",
+    "weather": "clear",
+    "mood_words": [
+      "warm",
+      "nostalgic",
+      "breezy",
+      "golden",
+      "euphoric"
+    ],
+    "palette": [
+      {
+        "name": "Sunset peach",
+        "hex": "#FF9E7A"
+      },
+      {
+        "name": "Ocean teal",
+        "hex": "#1FA7A7"
+      },
+      {
+        "name": "Dusk purple",
+        "hex": "#5B3F8C"
+      },
+      {
+        "name": "Sand",
+        "hex": "#F2D5A0"
+      }
+    ],
+    "visual_motifs": [
+      "ocean horizon",
+      "palm trees",
+      "sun glare",
+      "guard rails"
+    ],
+    "hook_line": "it's 2001. the sun's going down over the ocean, the windows are down and you're in first place on the final lap. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly convertible racing along a clifftop coastal highway at sunset, ocean and palm trees, dithered retro game render",
+      "low-poly race car on a sweeping coastal bend with a huge pink and orange sunset, fake retro HUD showing 1st place",
+      "wide shot of a seaside road with low-poly cliffs and a glowing sun on the horizon, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 10,
+    "duration_seconds": 1339.7,
+    "duration": "22:19",
+    "bpm_range": [
+      170,
+      174
+    ],
+    "style_tags": [
+      "amen break",
+      "breakbeat",
+      "cinematic",
+      "deep",
+      "jazzy",
+      "liquid",
+      "reese",
+      "rolling",
+      "two-step",
+      "warm"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Low Tide Circuit",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 172,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Final Shoreline",
+        "start_seconds": 117.21,
+        "timestamp": "01:57",
+        "bpm": 171,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Night Saltwater",
+        "start_seconds": 251.92,
+        "timestamp": "04:11",
+        "bpm": 171,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Offshore Run",
+        "start_seconds": 386.65,
+        "timestamp": "06:26",
+        "bpm": 171,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Coastline Loop",
+        "start_seconds": 521.39,
+        "timestamp": "08:41",
+        "bpm": 171,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Golden Hour Line",
+        "start_seconds": 656.13,
+        "timestamp": "10:56",
+        "bpm": 172,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Hidden Breakwater",
+        "start_seconds": 790.11,
+        "timestamp": "13:10",
+        "bpm": 171,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Night Tidewater",
+        "start_seconds": 924.82,
+        "timestamp": "15:24",
+        "bpm": 173,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Sunwash Stage",
+        "start_seconds": 1058.05,
+        "timestamp": "17:38",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Silent Seabreeze",
+        "start_seconds": 1190.5,
+        "timestamp": "19:50",
+        "bpm": 170,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "cinematic"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2026-11-30",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2026-11-30",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-11-30/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Night Saltwater",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.61,
+        "mix_position_seconds": 336.13,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-11-30/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Coastline Loop",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.61,
+        "mix_position_seconds": 605.6,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-11-30/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Sunwash Stage",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.52,
+        "mix_position_seconds": 1140.84,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-11-30/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-11-30/midi.zip"
+    },
+    "download_hint": "gh release download mix-2026-11-30 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. the sun's going down over the ocean, the windows are down and you're in first place on the final lap. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Low Tide Circuit\n01:57 Final Shoreline\n04:11 Night Saltwater\n06:26 Offshore Run\n08:41 Coastline Loop\n10:56 Golden Hour Line\n13:10 Hidden Breakwater\n15:24 Night Tidewater\n17:38 Sunwash Stage\n19:50 Silent Seabreeze\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Low Tide Circuit\n01:57 Final Shoreline\n04:11 Night Saltwater\n06:26 Offshore Run\n08:41 Coastline Loop\n10:56 Golden Hour Line\n13:10 Hidden Breakwater\n15:24 Night Tidewater\n17:38 Sunwash Stage\n19:50 Silent Seabreeze",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "coastal highway sunset",
+      "coastal highway",
+      "sunset",
+      "warm",
+      "nostalgic",
+      "breezy"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 0.84,
+    "duration_seconds": 1339.7
+  }
+}
