@@ -191,6 +191,7 @@
     "Dust Theory",
     "Earthrise",
     "Earthrise Approach",
+    "Earthrise Rush",
     "Echo",
     "Echo Drive",
     "Echo Line",
@@ -240,6 +241,7 @@
     "Final Overgrowth",
     "Final Reflex",
     "Final Rivet",
+    "Final Satellite",
     "Final Shoreline",
     "Final Slag",
     "Final Stillwater",
@@ -309,6 +311,7 @@
     "Hairpin",
     "Hairpin Line",
     "Halo",
+    "Halo Approach",
     "Halo Run",
     "Halogen",
     "Halogen Loop",
@@ -358,6 +361,7 @@
     "High Riverbend",
     "High Saltbush",
     "High Slipstreamer",
+    "High Stardust",
     "High Traction",
     "High Turbine",
     "High Turbo",
@@ -388,7 +392,9 @@
     "Hollow Sidewinder",
     "Hollow Stillwater",
     "Hollow Undertow",
+    "Hollow Velocity",
     "Horizon Line",
+    "Horizon Line Circuit",
     "Horizon Line Protocol",
     "Horizon Line Theory",
     "Humid",
@@ -425,6 +431,7 @@
     "Inertia Sprint",
     "Inertia Theory",
     "Ion",
+    "Ion Approach",
     "Ion Drive",
     "Iron",
     "Iron Line",
@@ -488,11 +495,13 @@
     "Lost Static",
     "Lost Waterfall",
     "Low Orbit",
+    "Low Orbit Drive",
     "Low Orbit Run",
     "Low Orbit Stage",
     "Low Tide",
     "Low Tide Circuit",
     "Low Tide Theory",
+    "Lunar",
     "Mesa",
     "Midnight",
     "Midnight Approach",
@@ -837,7 +846,8 @@
     "Whiteout Drive",
     "Whiteout Run",
     "Whiteout Theory",
-    "Zero G"
+    "Zero G",
+    "Zero G Circuit"
   ],
   "mixes": [
     {
@@ -1977,6 +1987,23 @@
         "Frostbite Circuit"
       ],
       "seconds": 1851
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "orbital",
+      "tracks": [
+        "Halo Approach",
+        "Low Orbit Drive",
+        "High Stardust",
+        "Ion Approach",
+        "Lunar",
+        "Final Satellite",
+        "Zero G Circuit",
+        "Hollow Velocity",
+        "Earthrise Rush",
+        "Horizon Line Circuit"
+      ],
+      "seconds": 1337
     }
   ]
 }
