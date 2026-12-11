@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "mix_id": "2026-12-11",
+  "date": "2026-12-11",
+  "theme": {
+    "id": "neon_rain",
+    "name": "Neon Rain Night Drive",
+    "scene": "A low-poly city expressway at night after rain, neon signs reflecting off wet asphalt, a lone car in first place.",
+    "setting": "city expressway",
+    "time_of_day": "night",
+    "weather": "rain",
+    "mood_words": [
+      "wet",
+      "neon",
+      "late night",
+      "lonely",
+      "fast"
+    ],
+    "palette": [
+      {
+        "name": "Neon magenta",
+        "hex": "#FF2E97"
+      },
+      {
+        "name": "Electric cyan",
+        "hex": "#00E5FF"
+      },
+      {
+        "name": "Wet asphalt",
+        "hex": "#14161F"
+      },
+      {
+        "name": "Sodium amber",
+        "hex": "#FFB347"
+      }
+    ],
+    "visual_motifs": [
+      "rain streaks",
+      "neon kanji-style signs (invented text only)",
+      "light trails",
+      "PS1 vertex wobble"
+    ],
+    "hook_line": "it's 2001. the rain hasn't stopped, the city's empty and you're still in first place. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly sports car racing on a wet neon city expressway at night, magenta and cyan reflections, rain streaks, dithered 2001 game render look",
+      "rear chase-cam view of a low-poly race car under neon signs in the rain, fake retro racing HUD with lap counter 3/3 and position 1st",
+      "wide shot of an empty neon city overpass at night, wet road, light trails, low-poly polygons, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 20,
+    "duration_seconds": 2651.53,
+    "duration": "44:11",
+    "bpm_range": [
+      172,
+      176
+    ],
+    "style_tags": [
+      "amen break",
+      "breakbeat",
+      "chopped breaks",
+      "cinematic",
+      "dark",
+      "deep",
+      "jazzy",
+      "jungle",
+      "liquid",
+      "moody",
+      "neuro-ish",
+      "reese",
+      "rolling",
+      "stabs",
+      "techstep",
+      "two-step",
+      "warm"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Hyper Turbo",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 175,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Wet Sprint",
+        "start_seconds": 115.2,
+        "timestamp": "01:55",
+        "bpm": 173,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "warm"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Throttle Approach",
+        "start_seconds": 248.32,
+        "timestamp": "04:08",
+        "bpm": 173,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Neon Protocol",
+        "start_seconds": 381.5,
+        "timestamp": "06:21",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Echo Transit",
+        "start_seconds": 513.94,
+        "timestamp": "08:33",
+        "bpm": 175,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Night Rain",
+        "start_seconds": 645.63,
+        "timestamp": "10:45",
+        "bpm": 172,
+        "style": "techstep, deep sub",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Reflex Sprint",
+        "start_seconds": 779.5,
+        "timestamp": "12:59",
+        "bpm": 173,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Glow Drive",
+        "start_seconds": 912.71,
+        "timestamp": "15:12",
+        "bpm": 174,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Cipher Circuit",
+        "start_seconds": 1045.15,
+        "timestamp": "17:25",
+        "bpm": 172,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Halogen Drive",
+        "start_seconds": 1179.04,
+        "timestamp": "19:39",
+        "bpm": 172,
+        "style": "rolling, stab bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "stabs",
+          "warm"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Overdrive Theory",
+        "start_seconds": 1313.0,
+        "timestamp": "21:52",
+        "bpm": 176,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Final Kickdown",
+        "start_seconds": 1444.02,
+        "timestamp": "24:04",
+        "bpm": 172,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Cold Midnight",
+        "start_seconds": 1577.86,
+        "timestamp": "26:17",
+        "bpm": 173,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Broken Static",
+        "start_seconds": 1711.07,
+        "timestamp": "28:31",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Lantern Circuit",
+        "start_seconds": 1843.51,
+        "timestamp": "30:43",
+        "bpm": 174,
+        "style": "jungle, reese bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Ramp Circuit",
+        "start_seconds": 1975.92,
+        "timestamp": "32:55",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Underpass Loop",
+        "start_seconds": 2108.34,
+        "timestamp": "35:08",
+        "bpm": 174,
+        "style": "jungle, reese bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Electric Overpass",
+        "start_seconds": 2240.75,
+        "timestamp": "37:20",
+        "bpm": 174,
+        "style": "jungle, growling bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Afterglow Circuit",
+        "start_seconds": 2373.16,
+        "timestamp": "39:33",
+        "bpm": 174,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Signal",
+        "start_seconds": 2505.58,
+        "timestamp": "41:45",
+        "bpm": 174,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "warm"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2026-12-11",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2026-12-11",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-11/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Cold Midnight",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.55,
+        "mix_position_seconds": 1661.12,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-11/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Lantern Circuit",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.52,
+        "mix_position_seconds": 1926.27,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-11/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Electric Overpass",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.52,
+        "mix_position_seconds": 2323.51,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-11/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-11/midi.zip"
+    },
+    "download_hint": "gh release download mix-2026-12-11 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. the rain hasn't stopped, the city's empty and you're still in first place. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Hyper Turbo\n01:55 Wet Sprint\n04:08 Throttle Approach\n06:21 Neon Protocol\n08:33 Echo Transit\n10:45 Night Rain\n12:59 Reflex Sprint\n15:12 Glow Drive\n17:25 Cipher Circuit\n19:39 Halogen Drive\n21:52 Overdrive Theory\n24:04 Final Kickdown\n26:17 Cold Midnight\n28:31 Broken Static\n30:43 Lantern Circuit\n32:55 Ramp Circuit\n35:08 Underpass Loop\n37:20 Electric Overpass\n39:33 Afterglow Circuit\n41:45 Signal\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Hyper Turbo\n01:55 Wet Sprint\n04:08 Throttle Approach\n06:21 Neon Protocol\n08:33 Echo Transit\n10:45 Night Rain\n12:59 Reflex Sprint\n15:12 Glow Drive\n17:25 Cipher Circuit\n19:39 Halogen Drive\n21:52 Overdrive Theory\n24:04 Final Kickdown\n26:17 Cold Midnight\n28:31 Broken Static\n30:43 Lantern Circuit\n32:55 Ramp Circuit\n35:08 Underpass Loop\n37:20 Electric Overpass\n39:33 Afterglow Circuit\n41:45 Signal",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "neon rain night drive",
+      "city expressway",
+      "night",
+      "wet",
+      "neon",
+      "late night"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 1.13,
+    "duration_seconds": 2651.53
+  }
+}
