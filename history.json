@@ -66,6 +66,7 @@
     "Broken Glacier",
     "Broken Grandstand",
     "Broken Grid",
+    "Broken Hairline",
     "Broken Heatwave",
     "Broken Inertia",
     "Broken Kickdown",
@@ -73,6 +74,7 @@
     "Broken Nitro",
     "Broken Offshore",
     "Broken Overdrive",
+    "Broken Overlook",
     "Broken Pinewood",
     "Broken Pulse",
     "Broken Rain",
@@ -134,6 +136,7 @@
     "Cold Overtake",
     "Cold Permafrost",
     "Cold Stardust",
+    "Cold Stillwater",
     "Cold Summit",
     "Cold Sunburn",
     "Cold Throttle",
@@ -370,6 +373,7 @@
     "Hidden Chicane",
     "Hidden Docking",
     "Hidden Downforce",
+    "Hidden Ember",
     "Hidden Exhaust",
     "Hidden Icefield",
     "Hidden Ironstone",
@@ -422,6 +426,7 @@
     "Hinterland Circuit",
     "Hoarfrost",
     "Hoarfrost Sprint",
+    "Hollow",
     "Hollow Approach",
     "Hollow Coastline",
     "Hollow Countersteer",
@@ -509,6 +514,7 @@
     "Kickdown Theory",
     "Kingfisher",
     "Kingfisher Approach",
+    "Kingsroad Circuit",
     "Kingsroad Line",
     "Kingsroad Stage",
     "Lantern",
@@ -696,6 +702,7 @@
     "Photo Finish Line",
     "Photo Finish Run",
     "Pinewood",
+    "Pinewood Approach",
     "Pinewood Loop",
     "Piston",
     "Piston Protocol",
@@ -755,6 +762,7 @@
     "Rev Limit Sprint",
     "Rev Limit Theory",
     "Ridgeline",
+    "Ridgeline Line",
     "Ridgeline Stage",
     "Riptide",
     "Riptide Rush",
@@ -845,6 +853,7 @@
     "Sub Zero Transit",
     "Summit",
     "Summit Rush",
+    "Summit Sprint",
     "Sump",
     "Sump Circuit",
     "Sump Protocol",
@@ -879,6 +888,7 @@
     "Timberline",
     "Timberline Sprint",
     "Timberline Stage",
+    "Timberline Transit",
     "Torque",
     "Torque Loop",
     "Torque Run",
@@ -2274,6 +2284,23 @@
         "Electric Sunwash"
       ],
       "seconds": 1870
+    },
+    {
+      "date": "2026-12-14",
+      "theme": "mountain",
+      "tracks": [
+        "Pinewood Approach",
+        "Broken Overlook",
+        "Hollow",
+        "Timberline Transit",
+        "Hidden Ember",
+        "Kingsroad Circuit",
+        "Broken Hairline",
+        "Summit Sprint",
+        "Cold Stillwater",
+        "Ridgeline Line"
+      ],
+      "seconds": 1337
     }
   ]
 }
