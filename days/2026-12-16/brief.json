@@ -1,0 +1,530 @@
+{
+  "schema_version": 1,
+  "mix_id": "2026-12-16",
+  "date": "2026-12-16",
+  "theme": {
+    "id": "outback",
+    "name": "Outback Dust Run",
+    "scene": "A red-dirt outback rally stage at golden hour, heat haze, spinifex and a dust plume behind the lead car.",
+    "setting": "outback rally stage",
+    "time_of_day": "golden hour",
+    "weather": "dry heat",
+    "mood_words": [
+      "dusty",
+      "hot",
+      "wide open",
+      "relentless",
+      "raw"
+    ],
+    "palette": [
+      {
+        "name": "Red earth",
+        "hex": "#B5451B"
+      },
+      {
+        "name": "Ochre",
+        "hex": "#D9922E"
+      },
+      {
+        "name": "Heat haze gold",
+        "hex": "#F4C95D"
+      },
+      {
+        "name": "Dusk blue",
+        "hex": "#2B3A67"
+      }
+    ],
+    "visual_motifs": [
+      "dust plume",
+      "heat shimmer",
+      "road train silhouettes",
+      "low sun flare"
+    ],
+    "hook_line": "it's 2001. red dirt, no shade for 400 clicks and nobody's caught you in three laps. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly rally car kicking up a red dust plume on an outback dirt road at golden hour, heat haze, dithered retro game render",
+      "low-poly desert track with spinifex and red rocks, sun low on the horizon, fake retro racing HUD showing 1st place",
+      "chase-cam view of a low-poly 4WD racer on a straight red dirt road toward a huge orange sunset, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 26,
+    "duration_seconds": 3434.89,
+    "duration": "57:14",
+    "bpm_range": [
+      170,
+      178
+    ],
+    "style_tags": [
+      "amen break",
+      "breakbeat",
+      "chopped breaks",
+      "cinematic",
+      "dark",
+      "deep",
+      "jungle",
+      "moody",
+      "neuro-ish",
+      "reese",
+      "stabs",
+      "techstep",
+      "two-step",
+      "warm"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Outstation Protocol",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 170,
+        "style": "amen break, stab bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "stabs",
+          "moody"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Long Paddock Circuit",
+        "start_seconds": 118.59,
+        "timestamp": "01:58",
+        "bpm": 170,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Spinifex Transit",
+        "start_seconds": 254.12,
+        "timestamp": "04:14",
+        "bpm": 170,
+        "style": "jungle, growling bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Red Dirt Circuit",
+        "start_seconds": 389.65,
+        "timestamp": "06:29",
+        "bpm": 171,
+        "style": "jungle, deep sub",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Electric Sunburn",
+        "start_seconds": 524.41,
+        "timestamp": "08:44",
+        "bpm": 170,
+        "style": "techstep, stab bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Boost Circuit",
+        "start_seconds": 659.91,
+        "timestamp": "10:59",
+        "bpm": 176,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Silent Dust",
+        "start_seconds": 790.99,
+        "timestamp": "13:10",
+        "bpm": 175,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Electric Mirage",
+        "start_seconds": 922.62,
+        "timestamp": "15:22",
+        "bpm": 173,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Inertia Circuit",
+        "start_seconds": 1055.74,
+        "timestamp": "17:35",
+        "bpm": 175,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Deep Momentum",
+        "start_seconds": 1187.45,
+        "timestamp": "19:47",
+        "bpm": 177,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Claypan Protocol",
+        "start_seconds": 1317.68,
+        "timestamp": "21:57",
+        "bpm": 171,
+        "style": "jungle, stab bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Dry Creek Approach",
+        "start_seconds": 1452.25,
+        "timestamp": "24:12",
+        "bpm": 178,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Burnout Sprint",
+        "start_seconds": 1581.88,
+        "timestamp": "26:21",
+        "bpm": 172,
+        "style": "jungle, growling bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Final Corrugation",
+        "start_seconds": 1715.66,
+        "timestamp": "28:35",
+        "bpm": 171,
+        "style": "jungle, reese bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Heatwave Line",
+        "start_seconds": 1850.37,
+        "timestamp": "30:50",
+        "bpm": 177,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Nitro Circuit",
+        "start_seconds": 1980.71,
+        "timestamp": "33:00",
+        "bpm": 175,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Gearshift Rush",
+        "start_seconds": 2112.31,
+        "timestamp": "35:12",
+        "bpm": 175,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Countersteer Line",
+        "start_seconds": 2243.97,
+        "timestamp": "37:23",
+        "bpm": 176,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Gibber Protocol",
+        "start_seconds": 2374.9,
+        "timestamp": "39:34",
+        "bpm": 178,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Night Ironstone",
+        "start_seconds": 2504.39,
+        "timestamp": "41:44",
+        "bpm": 177,
+        "style": "two-step, stab bass",
+        "style_tags": [
+          "two-step",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Velocity Line",
+        "start_seconds": 2634.54,
+        "timestamp": "43:54",
+        "bpm": 176,
+        "style": "techstep, stab bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Hyper Redline",
+        "start_seconds": 2765.42,
+        "timestamp": "46:05",
+        "bpm": 173,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Saltbush Stage",
+        "start_seconds": 2898.51,
+        "timestamp": "48:18",
+        "bpm": 177,
+        "style": "jungle, stab bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Bulldust Stage",
+        "start_seconds": 3028.79,
+        "timestamp": "50:28",
+        "bpm": 177,
+        "style": "jungle, growling bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Road Train Run",
+        "start_seconds": 3158.96,
+        "timestamp": "52:38",
+        "bpm": 173,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "warm"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Hyper Downforce",
+        "start_seconds": 3292.03,
+        "timestamp": "54:52",
+        "bpm": 178,
+        "style": "jungle, growling bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "neuro-ish",
+          "moody"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2026-12-16",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2026-12-16",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-16/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Velocity Line",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.45,
+        "mix_position_seconds": 2716.33,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-16/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Saltbush Stage",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.42,
+        "mix_position_seconds": 2979.98,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-16/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Hyper Downforce",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.39,
+        "mix_position_seconds": 3373.07,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-16/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-16/midi.zip"
+    },
+    "download_hint": "gh release download mix-2026-12-16 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. red dirt, no shade for 400 clicks and nobody's caught you in three laps. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Outstation Protocol\n01:58 Long Paddock Circuit\n04:14 Spinifex Transit\n06:29 Red Dirt Circuit\n08:44 Electric Sunburn\n10:59 Boost Circuit\n13:10 Silent Dust\n15:22 Electric Mirage\n17:35 Inertia Circuit\n19:47 Deep Momentum\n21:57 Claypan Protocol\n24:12 Dry Creek Approach\n26:21 Burnout Sprint\n28:35 Final Corrugation\n30:50 Heatwave Line\n33:00 Nitro Circuit\n35:12 Gearshift Rush\n37:23 Countersteer Line\n39:34 Gibber Protocol\n41:44 Night Ironstone\n43:54 Velocity Line\n46:05 Hyper Redline\n48:18 Saltbush Stage\n50:28 Bulldust Stage\n52:38 Road Train Run\n54:52 Hyper Downforce\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Outstation Protocol\n01:58 Long Paddock Circuit\n04:14 Spinifex Transit\n06:29 Red Dirt Circuit\n08:44 Electric Sunburn\n10:59 Boost Circuit\n13:10 Silent Dust\n15:22 Electric Mirage\n17:35 Inertia Circuit\n19:47 Deep Momentum\n21:57 Claypan Protocol\n24:12 Dry Creek Approach\n26:21 Burnout Sprint\n28:35 Final Corrugation\n30:50 Heatwave Line\n33:00 Nitro Circuit\n35:12 Gearshift Rush\n37:23 Countersteer Line\n39:34 Gibber Protocol\n41:44 Night Ironstone\n43:54 Velocity Line\n46:05 Hyper Redline\n48:18 Saltbush Stage\n50:28 Bulldust Stage\n52:38 Road Train Run\n54:52 Hyper Downforce",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "outback dust run",
+      "outback rally stage",
+      "golden hour",
+      "dusty",
+      "hot",
+      "wide open"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 1.05,
+    "duration_seconds": 3434.89
+  }
+}
