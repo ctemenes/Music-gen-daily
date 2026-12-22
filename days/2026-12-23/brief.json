@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "mix_id": "2026-12-23",
+  "date": "2026-12-23",
+  "theme": {
+    "id": "mountain",
+    "name": "Midnight Mountain Pass",
+    "scene": "A winding mountain pass at midnight, fog in the valleys, headlights sweeping across switchbacks.",
+    "setting": "mountain pass",
+    "time_of_day": "midnight",
+    "weather": "fog",
+    "mood_words": [
+      "moody",
+      "deep",
+      "winding",
+      "hypnotic",
+      "smooth"
+    ],
+    "palette": [
+      {
+        "name": "Midnight purple",
+        "hex": "#2A1446"
+      },
+      {
+        "name": "Fog grey",
+        "hex": "#8C93A8"
+      },
+      {
+        "name": "Headlight white",
+        "hex": "#FFF6D6"
+      },
+      {
+        "name": "Pine black",
+        "hex": "#0D1A14"
+      }
+    ],
+    "visual_motifs": [
+      "switchbacks",
+      "fog banks",
+      "headlight beams",
+      "pine forest"
+    ],
+    "hook_line": "it's 2001. fog in the valley, nothing but switchbacks and headlights, and you're the only one left out here. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly sports car on a winding mountain road at midnight, fog in the valley, headlight beams, dithered retro game render",
+      "low-poly switchback road lit only by headlights, purple night sky, fake retro HUD showing 1st place",
+      "aerial view of a serpentine mountain pass with light trails through pine forest, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 26,
+    "duration_seconds": 3487.93,
+    "duration": "58:07",
+    "bpm_range": [
+      170,
+      174
+    ],
+    "style_tags": [
+      "deep",
+      "jazzy",
+      "liquid",
+      "moody",
+      "reese",
+      "rolling",
+      "two-step",
+      "warm"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Cold Kingsroad",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 173,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Overlook Loop",
+        "start_seconds": 116.53,
+        "timestamp": "01:56",
+        "bpm": 170,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "warm"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Gearshift Approach",
+        "start_seconds": 251.98,
+        "timestamp": "04:11",
+        "bpm": 170,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Hidden Hollow",
+        "start_seconds": 387.5,
+        "timestamp": "06:27",
+        "bpm": 170,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Rev Limit Run",
+        "start_seconds": 523.03,
+        "timestamp": "08:43",
+        "bpm": 170,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Valley Floor Approach",
+        "start_seconds": 658.56,
+        "timestamp": "10:58",
+        "bpm": 172,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Night Stillwater",
+        "start_seconds": 792.57,
+        "timestamp": "13:12",
+        "bpm": 170,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Lost Switchback",
+        "start_seconds": 928.05,
+        "timestamp": "15:28",
+        "bpm": 171,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Silent Timberline",
+        "start_seconds": 1062.81,
+        "timestamp": "17:42",
+        "bpm": 174,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "warm"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Downforce Theory",
+        "start_seconds": 1195.31,
+        "timestamp": "19:55",
+        "bpm": 171,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Final Afterburn",
+        "start_seconds": 1329.96,
+        "timestamp": "22:09",
+        "bpm": 170,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Night Pinewood",
+        "start_seconds": 1465.46,
+        "timestamp": "24:25",
+        "bpm": 170,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Kickdown Transit",
+        "start_seconds": 1600.99,
+        "timestamp": "26:40",
+        "bpm": 172,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Night Countersteer",
+        "start_seconds": 1735.0,
+        "timestamp": "28:55",
+        "bpm": 173,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "moody"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Lost Nitro",
+        "start_seconds": 1868.21,
+        "timestamp": "31:08",
+        "bpm": 170,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Burnout Transit",
+        "start_seconds": 2003.65,
+        "timestamp": "33:23",
+        "bpm": 173,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "warm"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Deep Ember",
+        "start_seconds": 2136.92,
+        "timestamp": "35:36",
+        "bpm": 173,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Summit Loop",
+        "start_seconds": 2270.1,
+        "timestamp": "37:50",
+        "bpm": 171,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Ridgeline Sprint",
+        "start_seconds": 2404.78,
+        "timestamp": "40:04",
+        "bpm": 172,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Night Pass Transit",
+        "start_seconds": 2538.76,
+        "timestamp": "42:18",
+        "bpm": 173,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Throttle Circuit",
+        "start_seconds": 2671.97,
+        "timestamp": "44:31",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Hairline Stage",
+        "start_seconds": 2804.41,
+        "timestamp": "46:44",
+        "bpm": 174,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "warm"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Highland Theory",
+        "start_seconds": 2936.82,
+        "timestamp": "48:56",
+        "bpm": 170,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Fogline Theory",
+        "start_seconds": 3072.24,
+        "timestamp": "51:12",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Boost Run",
+        "start_seconds": 3204.76,
+        "timestamp": "53:24",
+        "bpm": 172,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Gradient Drive",
+        "start_seconds": 3338.66,
+        "timestamp": "55:38",
+        "bpm": 170,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2026-12-23",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2026-12-23",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-23/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Summit Loop",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.61,
+        "mix_position_seconds": 2354.25,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-23/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Throttle Circuit",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.52,
+        "mix_position_seconds": 2754.75,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-23/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Fogline Theory",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.52,
+        "mix_position_seconds": 3155.11,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-23/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-23/midi.zip"
+    },
+    "download_hint": "gh release download mix-2026-12-23 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. fog in the valley, nothing but switchbacks and headlights, and you're the only one left out here. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Cold Kingsroad\n01:56 Overlook Loop\n04:11 Gearshift Approach\n06:27 Hidden Hollow\n08:43 Rev Limit Run\n10:58 Valley Floor Approach\n13:12 Night Stillwater\n15:28 Lost Switchback\n17:42 Silent Timberline\n19:55 Downforce Theory\n22:09 Final Afterburn\n24:25 Night Pinewood\n26:40 Kickdown Transit\n28:55 Night Countersteer\n31:08 Lost Nitro\n33:23 Burnout Transit\n35:36 Deep Ember\n37:50 Summit Loop\n40:04 Ridgeline Sprint\n42:18 Night Pass Transit\n44:31 Throttle Circuit\n46:44 Hairline Stage\n48:56 Highland Theory\n51:12 Fogline Theory\n53:24 Boost Run\n55:38 Gradient Drive\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Cold Kingsroad\n01:56 Overlook Loop\n04:11 Gearshift Approach\n06:27 Hidden Hollow\n08:43 Rev Limit Run\n10:58 Valley Floor Approach\n13:12 Night Stillwater\n15:28 Lost Switchback\n17:42 Silent Timberline\n19:55 Downforce Theory\n22:09 Final Afterburn\n24:25 Night Pinewood\n26:40 Kickdown Transit\n28:55 Night Countersteer\n31:08 Lost Nitro\n33:23 Burnout Transit\n35:36 Deep Ember\n37:50 Summit Loop\n40:04 Ridgeline Sprint\n42:18 Night Pass Transit\n44:31 Throttle Circuit\n46:44 Hairline Stage\n48:56 Highland Theory\n51:12 Fogline Theory\n53:24 Boost Run\n55:38 Gradient Drive",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "midnight mountain pass",
+      "mountain pass",
+      "midnight",
+      "moody",
+      "deep",
+      "winding"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 0.66,
+    "duration_seconds": 3487.93
+  }
+}
