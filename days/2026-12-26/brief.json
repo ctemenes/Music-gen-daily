@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "mix_id": "2026-12-26",
+  "date": "2026-12-26",
+  "theme": {
+    "id": "coastal",
+    "name": "Coastal Highway Sunset",
+    "scene": "A clifftop coastal highway at sunset, ocean on one side, palm trees and a long sweeping bend.",
+    "setting": "coastal highway",
+    "time_of_day": "sunset",
+    "weather": "clear",
+    "mood_words": [
+      "warm",
+      "nostalgic",
+      "breezy",
+      "golden",
+      "euphoric"
+    ],
+    "palette": [
+      {
+        "name": "Sunset peach",
+        "hex": "#FF9E7A"
+      },
+      {
+        "name": "Ocean teal",
+        "hex": "#1FA7A7"
+      },
+      {
+        "name": "Dusk purple",
+        "hex": "#5B3F8C"
+      },
+      {
+        "name": "Sand",
+        "hex": "#F2D5A0"
+      }
+    ],
+    "visual_motifs": [
+      "ocean horizon",
+      "palm trees",
+      "sun glare",
+      "guard rails"
+    ],
+    "hook_line": "it's 2001. the sun's going down over the ocean, the windows are down and you're in first place on the final lap. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly convertible racing along a clifftop coastal highway at sunset, ocean and palm trees, dithered retro game render",
+      "low-poly race car on a sweeping coastal bend with a huge pink and orange sunset, fake retro HUD showing 1st place",
+      "wide shot of a seaside road with low-poly cliffs and a glowing sun on the horizon, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 26,
+    "duration_seconds": 3475.25,
+    "duration": "57:55",
+    "bpm_range": [
+      170,
+      174
+    ],
+    "style_tags": [
+      "amen break",
+      "breakbeat",
+      "cinematic",
+      "deep",
+      "jazzy",
+      "liquid",
+      "reese",
+      "rolling",
+      "stabs",
+      "two-step",
+      "warm"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Golden Hour Run",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 173,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Night Overdrive",
+        "start_seconds": 116.53,
+        "timestamp": "01:56",
+        "bpm": 171,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Seabreeze Stage",
+        "start_seconds": 251.21,
+        "timestamp": "04:11",
+        "bpm": 173,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Electric Breakwater",
+        "start_seconds": 384.45,
+        "timestamp": "06:24",
+        "bpm": 171,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Silent Shoreline",
+        "start_seconds": 519.13,
+        "timestamp": "08:39",
+        "bpm": 173,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Final Riptide",
+        "start_seconds": 652.36,
+        "timestamp": "10:52",
+        "bpm": 172,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Saltwater Sprint",
+        "start_seconds": 786.29,
+        "timestamp": "13:06",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Momentum Sprint",
+        "start_seconds": 918.76,
+        "timestamp": "15:18",
+        "bpm": 172,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Undertow Line",
+        "start_seconds": 1052.66,
+        "timestamp": "17:32",
+        "bpm": 170,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Tidewater Circuit",
+        "start_seconds": 1188.13,
+        "timestamp": "19:48",
+        "bpm": 173,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Night Velocity",
+        "start_seconds": 1321.39,
+        "timestamp": "22:01",
+        "bpm": 174,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Boost Rush",
+        "start_seconds": 1453.83,
+        "timestamp": "24:13",
+        "bpm": 173,
+        "style": "rolling, reese bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Hyper Inertia",
+        "start_seconds": 1586.98,
+        "timestamp": "26:26",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Lighthouse Rush",
+        "start_seconds": 1719.43,
+        "timestamp": "28:39",
+        "bpm": 174,
+        "style": "two-step, deep sub",
+        "style_tags": [
+          "two-step",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Headland Drive",
+        "start_seconds": 1851.84,
+        "timestamp": "30:51",
+        "bpm": 172,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Coastline Stage",
+        "start_seconds": 1985.74,
+        "timestamp": "33:05",
+        "bpm": 170,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Swell Line",
+        "start_seconds": 2121.21,
+        "timestamp": "35:21",
+        "bpm": 173,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Cold Burnout",
+        "start_seconds": 2254.47,
+        "timestamp": "37:34",
+        "bpm": 170,
+        "style": "rolling, stab bass",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Low Tide Loop",
+        "start_seconds": 2389.92,
+        "timestamp": "39:49",
+        "bpm": 173,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Lost Offshore",
+        "start_seconds": 2523.18,
+        "timestamp": "42:03",
+        "bpm": 171,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Palm Line Circuit",
+        "start_seconds": 2657.86,
+        "timestamp": "44:17",
+        "bpm": 173,
+        "style": "two-step, stab bass",
+        "style_tags": [
+          "two-step",
+          "stabs",
+          "warm"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Lost Downforce",
+        "start_seconds": 2791.1,
+        "timestamp": "46:31",
+        "bpm": 171,
+        "style": "amen break, deep sub",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "deep",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Wheelspin Run",
+        "start_seconds": 2925.78,
+        "timestamp": "48:45",
+        "bpm": 173,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Hyper Sunwash",
+        "start_seconds": 3059.01,
+        "timestamp": "50:59",
+        "bpm": 170,
+        "style": "rolling, deep sub",
+        "style_tags": [
+          "liquid",
+          "rolling",
+          "deep",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Cold Redline",
+        "start_seconds": 3194.46,
+        "timestamp": "53:14",
+        "bpm": 171,
+        "style": "amen break, stab bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "stabs",
+          "jazzy"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Afterburn Run",
+        "start_seconds": 3329.22,
+        "timestamp": "55:29",
+        "bpm": 174,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "cinematic"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2026-12-26",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2026-12-26",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-26/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Swell Line",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.55,
+        "mix_position_seconds": 2204.53,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-26/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Low Tide Loop",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.55,
+        "mix_position_seconds": 2473.24,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-26/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Cold Redline",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.61,
+        "mix_position_seconds": 3278.7,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-26/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2026-12-26/midi.zip"
+    },
+    "download_hint": "gh release download mix-2026-12-26 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. the sun's going down over the ocean, the windows are down and you're in first place on the final lap. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Golden Hour Run\n01:56 Night Overdrive\n04:11 Seabreeze Stage\n06:24 Electric Breakwater\n08:39 Silent Shoreline\n10:52 Final Riptide\n13:06 Saltwater Sprint\n15:18 Momentum Sprint\n17:32 Undertow Line\n19:48 Tidewater Circuit\n22:01 Night Velocity\n24:13 Boost Rush\n26:26 Hyper Inertia\n28:39 Lighthouse Rush\n30:51 Headland Drive\n33:05 Coastline Stage\n35:21 Swell Line\n37:34 Cold Burnout\n39:49 Low Tide Loop\n42:03 Lost Offshore\n44:17 Palm Line Circuit\n46:31 Lost Downforce\n48:45 Wheelspin Run\n50:59 Hyper Sunwash\n53:14 Cold Redline\n55:29 Afterburn Run\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Golden Hour Run\n01:56 Night Overdrive\n04:11 Seabreeze Stage\n06:24 Electric Breakwater\n08:39 Silent Shoreline\n10:52 Final Riptide\n13:06 Saltwater Sprint\n15:18 Momentum Sprint\n17:32 Undertow Line\n19:48 Tidewater Circuit\n22:01 Night Velocity\n24:13 Boost Rush\n26:26 Hyper Inertia\n28:39 Lighthouse Rush\n30:51 Headland Drive\n33:05 Coastline Stage\n35:21 Swell Line\n37:34 Cold Burnout\n39:49 Low Tide Loop\n42:03 Lost Offshore\n44:17 Palm Line Circuit\n46:31 Lost Downforce\n48:45 Wheelspin Run\n50:59 Hyper Sunwash\n53:14 Cold Redline\n55:29 Afterburn Run",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "coastal highway sunset",
+      "coastal highway",
+      "sunset",
+      "warm",
+      "nostalgic",
+      "breezy"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 1.18,
+    "duration_seconds": 3475.25
+  }
+}
