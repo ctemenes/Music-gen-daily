@@ -30,6 +30,7 @@
     "Airlock Approach",
     "Airlock Circuit",
     "Airlock Theory",
+    "Airlock Transit",
     "Apex",
     "Apex Drive",
     "Apex Loop",
@@ -108,6 +109,7 @@
     "Bulldust Stage",
     "Burnout",
     "Burnout Approach",
+    "Burnout Drive",
     "Burnout Line",
     "Burnout Run",
     "Burnout Rush",
@@ -269,6 +271,7 @@
     "Dust Theory",
     "Earthrise",
     "Earthrise Approach",
+    "Earthrise Loop",
     "Earthrise Rush",
     "Earthrise Theory",
     "Echo",
@@ -454,6 +457,7 @@
     "Hidden Chicane",
     "Hidden Docking",
     "Hidden Downforce",
+    "Hidden Drift",
     "Hidden Dune",
     "Hidden Ember",
     "Hidden Exhaust",
@@ -694,12 +698,14 @@
     "Low Orbit Drive",
     "Low Orbit Loop",
     "Low Orbit Run",
+    "Low Orbit Sprint",
     "Low Orbit Stage",
     "Low Tide",
     "Low Tide Circuit",
     "Low Tide Loop",
     "Low Tide Theory",
     "Lunar",
+    "Lunar Drive",
     "Mesa",
     "Mesa Sprint",
     "Midnight",
@@ -844,6 +850,7 @@
     "Palm Line Loop",
     "Parallax",
     "Parallax Circuit",
+    "Parallax Loop",
     "Parallax Stage",
     "Parallax Transit",
     "Parallax Tunnel",
@@ -962,6 +969,7 @@
     "Satellite Circuit",
     "Satellite Loop",
     "Satellite Rush",
+    "Satellite Transit",
     "Seabreeze",
     "Seabreeze Line",
     "Seabreeze Stage",
@@ -1007,6 +1015,7 @@
     "Silent Shoreline",
     "Silent Slipstreamer",
     "Silent Snowblind",
+    "Silent Stardust",
     "Silent Timberline",
     "Silent Turbo",
     "Silent Velocity",
@@ -1182,6 +1191,7 @@
     "Whiteout Run",
     "Whiteout Theory",
     "Zero G",
+    "Zero G Approach",
     "Zero G Circuit",
     "Zero G Theory"
   ],
@@ -2809,6 +2819,23 @@
         "Hairpin Theory"
       ],
       "seconds": 1823
+    },
+    {
+      "date": "2026-12-28",
+      "theme": "orbital",
+      "tracks": [
+        "Satellite Transit",
+        "Hidden Drift",
+        "Low Orbit Sprint",
+        "Parallax Loop",
+        "Airlock Transit",
+        "Earthrise Loop",
+        "Silent Stardust",
+        "Burnout Drive",
+        "Lunar Drive",
+        "Zero G Approach"
+      ],
+      "seconds": 1344
     }
   ]
 }
