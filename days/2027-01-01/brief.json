@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "mix_id": "2027-01-01",
+  "date": "2027-01-01",
+  "theme": {
+    "id": "desert_neon",
+    "name": "Desert Night Neon",
+    "scene": "A neon-lit highway across a night desert, roadside motels, cacti and a giant moon.",
+    "setting": "desert highway",
+    "time_of_day": "night",
+    "weather": "clear",
+    "mood_words": [
+      "eerie",
+      "neon",
+      "hypnotic",
+      "sinister",
+      "cruising"
+    ],
+    "palette": [
+      {
+        "name": "Motel pink",
+        "hex": "#FF4FA3"
+      },
+      {
+        "name": "Desert night",
+        "hex": "#1A0F2E"
+      },
+      {
+        "name": "Moon white",
+        "hex": "#F2EFE6"
+      },
+      {
+        "name": "Cactus teal",
+        "hex": "#1BB39A"
+      }
+    ],
+    "visual_motifs": [
+      "giant moon",
+      "motel neon",
+      "cacti silhouettes",
+      "endless straight road"
+    ],
+    "hook_line": "it's 2001. two in the morning, a motel sign buzzing on the horizon and nothing in the mirrors. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly muscle car on a straight desert highway at night under a giant moon, neon motel sign, dithered retro game render",
+      "low-poly racer passing cacti silhouettes with pink and teal neon glow, fake retro HUD showing 1st place",
+      "wide shot of a desert road vanishing to the horizon at night, low-poly mesas, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 20,
+    "duration_seconds": 2641.81,
+    "duration": "44:01",
+    "bpm_range": [
+      172,
+      176
+    ],
+    "style_tags": [
+      "amen break",
+      "breakbeat",
+      "chopped breaks",
+      "cinematic",
+      "dark",
+      "jungle",
+      "moody",
+      "neuro-ish",
+      "reese",
+      "stabs",
+      "techstep",
+      "two-step",
+      "warm"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Hidden Kickdown",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 176,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Cold Sidewinder",
+        "start_seconds": 114.55,
+        "timestamp": "01:54",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Hollow Coyote",
+        "start_seconds": 246.9,
+        "timestamp": "04:06",
+        "bpm": 175,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Throttle Sprint",
+        "start_seconds": 378.59,
+        "timestamp": "06:18",
+        "bpm": 175,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Dune Loop",
+        "start_seconds": 510.25,
+        "timestamp": "08:30",
+        "bpm": 175,
+        "style": "jungle, reese bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Mesa Rush",
+        "start_seconds": 641.9,
+        "timestamp": "10:41",
+        "bpm": 173,
+        "style": "two-step, stab bass",
+        "style_tags": [
+          "two-step",
+          "stabs",
+          "warm"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Vacancy Loop",
+        "start_seconds": 775.03,
+        "timestamp": "12:55",
+        "bpm": 176,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Hidden Cactus",
+        "start_seconds": 906.02,
+        "timestamp": "15:06",
+        "bpm": 174,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Mirage Line Run",
+        "start_seconds": 1038.38,
+        "timestamp": "17:18",
+        "bpm": 172,
+        "style": "jungle, stab bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "stabs",
+          "warm"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Hyper Moonbeam",
+        "start_seconds": 1172.27,
+        "timestamp": "19:32",
+        "bpm": 173,
+        "style": "jungle, reese bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "reese",
+          "warm"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Ghost Town Theory",
+        "start_seconds": 1305.48,
+        "timestamp": "21:45",
+        "bpm": 173,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Lost Sundown",
+        "start_seconds": 1438.66,
+        "timestamp": "23:58",
+        "bpm": 173,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Downforce Drive",
+        "start_seconds": 1571.84,
+        "timestamp": "26:11",
+        "bpm": 175,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Deep Traction",
+        "start_seconds": 1703.55,
+        "timestamp": "28:23",
+        "bpm": 173,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "warm"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Inertia Loop",
+        "start_seconds": 1836.68,
+        "timestamp": "30:36",
+        "bpm": 175,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Broken Nightshade",
+        "start_seconds": 1968.39,
+        "timestamp": "32:48",
+        "bpm": 174,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Broken Motel",
+        "start_seconds": 2100.77,
+        "timestamp": "35:00",
+        "bpm": 175,
+        "style": "techstep, stab bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "stabs",
+          "moody"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Neon Mile Sprint",
+        "start_seconds": 2232.46,
+        "timestamp": "37:12",
+        "bpm": 176,
+        "style": "jungle, stab bass",
+        "style_tags": [
+          "jungle",
+          "chopped breaks",
+          "stabs",
+          "warm"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Electric Mojave",
+        "start_seconds": 2363.4,
+        "timestamp": "39:23",
+        "bpm": 176,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Dry Lake Run",
+        "start_seconds": 2494.3,
+        "timestamp": "41:34",
+        "bpm": 172,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "moody"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2027-01-01",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2027-01-01",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-01/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Downforce Drive",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.49,
+        "mix_position_seconds": 1654.18,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-01/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Inertia Loop",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.49,
+        "mix_position_seconds": 1919.02,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-01/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Neon Mile Sprint",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.45,
+        "mix_position_seconds": 2314.3,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-01/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-01/midi.zip"
+    },
+    "download_hint": "gh release download mix-2027-01-01 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. two in the morning, a motel sign buzzing on the horizon and nothing in the mirrors. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Hidden Kickdown\n01:54 Cold Sidewinder\n04:06 Hollow Coyote\n06:18 Throttle Sprint\n08:30 Dune Loop\n10:41 Mesa Rush\n12:55 Vacancy Loop\n15:06 Hidden Cactus\n17:18 Mirage Line Run\n19:32 Hyper Moonbeam\n21:45 Ghost Town Theory\n23:58 Lost Sundown\n26:11 Downforce Drive\n28:23 Deep Traction\n30:36 Inertia Loop\n32:48 Broken Nightshade\n35:00 Broken Motel\n37:12 Neon Mile Sprint\n39:23 Electric Mojave\n41:34 Dry Lake Run\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Hidden Kickdown\n01:54 Cold Sidewinder\n04:06 Hollow Coyote\n06:18 Throttle Sprint\n08:30 Dune Loop\n10:41 Mesa Rush\n12:55 Vacancy Loop\n15:06 Hidden Cactus\n17:18 Mirage Line Run\n19:32 Hyper Moonbeam\n21:45 Ghost Town Theory\n23:58 Lost Sundown\n26:11 Downforce Drive\n28:23 Deep Traction\n30:36 Inertia Loop\n32:48 Broken Nightshade\n35:00 Broken Motel\n37:12 Neon Mile Sprint\n39:23 Electric Mojave\n41:34 Dry Lake Run",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "desert night neon",
+      "desert highway",
+      "night",
+      "eerie",
+      "neon",
+      "hypnotic"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 0.87,
+    "duration_seconds": 2641.81
+  }
+}
