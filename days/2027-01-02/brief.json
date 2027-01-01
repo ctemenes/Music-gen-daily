@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "mix_id": "2027-01-02",
+  "date": "2027-01-02",
+  "theme": {
+    "id": "industrial",
+    "name": "Industrial Underground",
+    "scene": "A tight racing line through a disused factory and service tunnels, sodium lights, sparks and steam vents.",
+    "setting": "factory tunnels",
+    "time_of_day": "underground",
+    "weather": "steam",
+    "mood_words": [
+      "dark",
+      "mechanical",
+      "aggressive",
+      "heavy",
+      "tense"
+    ],
+    "palette": [
+      {
+        "name": "Sodium orange",
+        "hex": "#FF8C1A"
+      },
+      {
+        "name": "Gunmetal",
+        "hex": "#2E3338"
+      },
+      {
+        "name": "Hazard yellow",
+        "hex": "#F2C230"
+      },
+      {
+        "name": "Rust",
+        "hex": "#7A3B1E"
+      }
+    ],
+    "visual_motifs": [
+      "sparks",
+      "steam vents",
+      "hazard stripes",
+      "tunnel lights rushing past"
+    ],
+    "hook_line": "it's 2001. the tunnel lights are flickering, the walls are close and you can't hear anyone behind you. 🏁",
+    "thumbnail_prompts": [
+      "PS1-era low-poly race car blasting through an industrial tunnel lit by orange sodium lights, sparks flying, dithered retro game render",
+      "low-poly factory race track with hazard stripes, steam vents and rusted metal, fake retro HUD showing 1st place",
+      "chase-cam view of a low-poly racer driving on the wall of a dark concrete tunnel, light streaks, Y2K game aesthetic"
+    ]
+  },
+  "music": {
+    "track_count": 26,
+    "duration_seconds": 3405.25,
+    "duration": "56:45",
+    "bpm_range": [
+      174,
+      178
+    ],
+    "style_tags": [
+      "amen break",
+      "breakbeat",
+      "cinematic",
+      "dark",
+      "moody",
+      "neuro-ish",
+      "reese",
+      "stabs",
+      "techstep",
+      "two-step"
+    ],
+    "tracks": [
+      {
+        "n": 1,
+        "title": "Piston Loop",
+        "start_seconds": 0.0,
+        "timestamp": "00:00",
+        "bpm": 176,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Blackout Protocol",
+        "start_seconds": 114.55,
+        "timestamp": "01:54",
+        "bpm": 176,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Deep Conveyor",
+        "start_seconds": 245.45,
+        "timestamp": "04:05",
+        "bpm": 174,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Foundry Drive",
+        "start_seconds": 377.81,
+        "timestamp": "06:17",
+        "bpm": 176,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Cold Turbine",
+        "start_seconds": 508.78,
+        "timestamp": "08:28",
+        "bpm": 175,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Wheelspin Drive",
+        "start_seconds": 640.41,
+        "timestamp": "10:40",
+        "bpm": 177,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Velocity Sprint",
+        "start_seconds": 770.63,
+        "timestamp": "12:50",
+        "bpm": 175,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Hidden Gantry",
+        "start_seconds": 902.23,
+        "timestamp": "15:02",
+        "bpm": 175,
+        "style": "amen break, reese bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Silent Traction",
+        "start_seconds": 1033.89,
+        "timestamp": "17:13",
+        "bpm": 175,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "High Kickdown",
+        "start_seconds": 1165.55,
+        "timestamp": "19:25",
+        "bpm": 175,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Bulkhead Circuit",
+        "start_seconds": 1297.2,
+        "timestamp": "21:37",
+        "bpm": 176,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Furnace Sprint",
+        "start_seconds": 1428.14,
+        "timestamp": "23:48",
+        "bpm": 176,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Flywheel Sprint",
+        "start_seconds": 1559.05,
+        "timestamp": "25:59",
+        "bpm": 176,
+        "style": "amen break, growling bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Exhaust Stage",
+        "start_seconds": 1689.96,
+        "timestamp": "28:09",
+        "bpm": 177,
+        "style": "two-step, stab bass",
+        "style_tags": [
+          "two-step",
+          "stabs",
+          "moody"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Slag Transit",
+        "start_seconds": 1820.16,
+        "timestamp": "30:20",
+        "bpm": 177,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Turbo Rush",
+        "start_seconds": 1950.32,
+        "timestamp": "32:30",
+        "bpm": 177,
+        "style": "two-step, stab bass",
+        "style_tags": [
+          "two-step",
+          "stabs",
+          "moody"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Lost Torque",
+        "start_seconds": 2080.49,
+        "timestamp": "34:40",
+        "bpm": 174,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Pressure Protocol",
+        "start_seconds": 2212.83,
+        "timestamp": "36:52",
+        "bpm": 178,
+        "style": "two-step, growling bass",
+        "style_tags": [
+          "two-step",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Burnout Circuit",
+        "start_seconds": 2342.37,
+        "timestamp": "39:02",
+        "bpm": 175,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "moody"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Sump Approach",
+        "start_seconds": 2473.95,
+        "timestamp": "41:13",
+        "bpm": 174,
+        "style": "techstep, reese bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Lost Rivet",
+        "start_seconds": 2606.33,
+        "timestamp": "43:26",
+        "bpm": 174,
+        "style": "amen break, stab bass",
+        "style_tags": [
+          "amen break",
+          "breakbeat",
+          "stabs",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Electric Iron",
+        "start_seconds": 2738.75,
+        "timestamp": "45:38",
+        "bpm": 176,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Momentum Theory",
+        "start_seconds": 2869.71,
+        "timestamp": "47:49",
+        "bpm": 176,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "cinematic"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Boost Protocol",
+        "start_seconds": 3000.62,
+        "timestamp": "50:00",
+        "bpm": 174,
+        "style": "two-step, reese bass",
+        "style_tags": [
+          "two-step",
+          "reese",
+          "moody"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Silent Overdrive",
+        "start_seconds": 3132.98,
+        "timestamp": "52:12",
+        "bpm": 178,
+        "style": "techstep, stab bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "stabs",
+          "moody"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Throttle Stage",
+        "start_seconds": 3262.53,
+        "timestamp": "54:22",
+        "bpm": 178,
+        "style": "techstep, growling bass",
+        "style_tags": [
+          "techstep",
+          "dark",
+          "neuro-ish",
+          "moody"
+        ]
+      }
+    ],
+    "transitions": "Continuous mix. Every track hands over to the next with an 8-bar DJ transition (tempo glide, filter sweep, impact and riser), about 11 seconds each."
+  },
+  "audio": {
+    "release_tag": "mix-2027-01-02",
+    "release_url": "https://github.com/ctemenes/Music-gen-daily/releases/tag/mix-2027-01-02",
+    "mix": {
+      "file": "mix.mp3",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-02/mix.mp3",
+      "format": "mp3 320kbps 44.1kHz stereo"
+    },
+    "shorts": [
+      {
+        "file": "short_1.mp3",
+        "track": "Burnout Circuit",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.49,
+        "mix_position_seconds": 2424.58,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-02/short_1.mp3"
+      },
+      {
+        "file": "short_2.mp3",
+        "track": "Electric Iron",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.45,
+        "mix_position_seconds": 2820.62,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-02/short_2.mp3"
+      },
+      {
+        "file": "short_3.mp3",
+        "track": "Silent Overdrive",
+        "seconds": 45,
+        "drop_hits_at_seconds": 5.39,
+        "mix_position_seconds": 3213.99,
+        "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-02/short_3.mp3"
+      }
+    ],
+    "midi": {
+      "file": "midi.zip",
+      "url": "https://github.com/ctemenes/Music-gen-daily/releases/download/mix-2027-01-02/midi.zip"
+    },
+    "download_hint": "gh release download mix-2027-01-02 -R ctemenes/Music-gen-daily"
+  },
+  "youtube": {
+    "description": "it's 2001. the tunnel lights are flickering, the walls are close and you can't hear anyone behind you. 🏁\nY2K drum & bass in the spirit of Rollcage Stage II and the PS1 racing era: breakbeats, rolling bass and that late 90s / early 2000s game soundtrack energy.\n\nPut it on for driving, gaming, coding, studying or just staring out the window pretending you're in a loading screen.\n\n━━━━━━━━━━━━━━━\nTRACKLIST\n00:00 Piston Loop\n01:54 Blackout Protocol\n04:05 Deep Conveyor\n06:17 Foundry Drive\n08:28 Cold Turbine\n10:40 Wheelspin Drive\n12:50 Velocity Sprint\n15:02 Hidden Gantry\n17:13 Silent Traction\n19:25 High Kickdown\n21:37 Bulkhead Circuit\n23:48 Furnace Sprint\n25:59 Flywheel Sprint\n28:09 Exhaust Stage\n30:20 Slag Transit\n32:30 Turbo Rush\n34:40 Lost Torque\n36:52 Pressure Protocol\n39:02 Burnout Circuit\n41:13 Sump Approach\n43:26 Lost Rivet\n45:38 Electric Iron\n47:49 Momentum Theory\n50:00 Boost Protocol\n52:12 Silent Overdrive\n54:22 Throttle Stage\n━━━━━━━━━━━━━━━\n\n🏎️ Visuals: Digital Aura Racing Team\n🎛️ Music: original tracks generated with custom Python scripts\n💿 Inspired by the sound of Rollcage Stage II and classic PS1 racers. Not affiliated with or endorsed by the original game or its publishers.\n\nIf this takes you back, drop your favourite old racing game in the comments and subscribe for more Y2K DnB.\n\n#y2kdnb #drumandbass #ps1",
+    "tracklist_text": "00:00 Piston Loop\n01:54 Blackout Protocol\n04:05 Deep Conveyor\n06:17 Foundry Drive\n08:28 Cold Turbine\n10:40 Wheelspin Drive\n12:50 Velocity Sprint\n15:02 Hidden Gantry\n17:13 Silent Traction\n19:25 High Kickdown\n21:37 Bulkhead Circuit\n23:48 Furnace Sprint\n25:59 Flywheel Sprint\n28:09 Exhaust Stage\n30:20 Slag Transit\n32:30 Turbo Rush\n34:40 Lost Torque\n36:52 Pressure Protocol\n39:02 Burnout Circuit\n41:13 Sump Approach\n43:26 Lost Rivet\n45:38 Electric Iron\n47:49 Momentum Theory\n50:00 Boost Protocol\n52:12 Silent Overdrive\n54:22 Throttle Stage",
+    "tags": [
+      "y2k dnb",
+      "ps1 drum and bass",
+      "racing game music",
+      "2000s jungle",
+      "liquid dnb",
+      "retro racing",
+      "rollcage style",
+      "low poly dnb",
+      "breakbeat mix",
+      "drum and bass mix",
+      "ps1 racing",
+      "y2k aesthetic",
+      "industrial underground",
+      "factory tunnels",
+      "underground",
+      "dark",
+      "mechanical",
+      "aggressive"
+    ],
+    "hashtags": [
+      "#y2kdnb",
+      "#drumandbass",
+      "#ps1"
+    ],
+    "chapters_note": "Timestamps assume the video starts exactly when the mix starts. If the video adds an intro, add its length to every timestamp except 00:00."
+  },
+  "handoff": {
+    "next_agent_tasks": [
+      "Write 3 title options. Keep 'Y2K DnB' or 'PS1 drum and bass' in the title and lean on the theme's scene (e.g. a short second-person scenario like the hook line). Under 70 characters.",
+      "Make a 1280x720 thumbnail from theme.thumbnail_prompts and theme.palette: low-poly PS1 look, one strong focal car, high contrast, at most 3 to 4 words of text.",
+      "Make the video loop: a clean 16:9 frame of the thumbnail scene (no text or spine), then a 15s Kling 3.0 Pro clip (sound off) with that frame as BOTH start and end image. The video prompt must always ask for high speed: the car racing flat out, road markings, streetlights and scenery rushing past fast, motion blur, constant high speed. Then run the 'Mix video to YouTube' workflow with the clip URL; it fixes the seam and speeds the loop up (speed input, default 2.5x) before looping it under mix.mp3.",
+      "Make 3 vertical Shorts from audio.shorts; the drop lands at drop_hits_at_seconds, so cut visuals to it. Each Short should point to the full mix.",
+      "Use youtube.description as-is (adjust timestamps if the video has an intro) and youtube.tags."
+    ],
+    "rules": [
+      "Do not use Rollcage, Psygnosis, Sony or PlayStation logos, box art or real game footage.",
+      "Do not claim the music is from or affiliated with Rollcage or any real game.",
+      "Keep the 'generated with custom Python scripts' line in the description."
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "problems": [],
+    "peak": 0.95,
+    "clipped_samples": 0,
+    "worst_seam_ratio": 0.98,
+    "duration_seconds": 3405.25
+  }
+}
